@@ -18,9 +18,9 @@ assets="../assets"
 
 JDK_version="17.0.2"
 
-TOOLS_version="33.0.0"
+TOOLS_version="36.0.0"
 
-SDK_version="35"
+SDK_version="36"
 
 #--------------------------------------------------------------------------------------------------
 # environment

@@ -85,7 +85,7 @@ android {
         resConfig "en"
 
         // SDK_version
-        targetSdkVersion 35
+        targetSdkVersion 36
         // SDK_version_minimum
         minSdkVersion 24
     }
