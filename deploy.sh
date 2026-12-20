@@ -282,6 +282,7 @@ if [ $os = "windows" ]; then
         # NOTE: FFmpeg plays its audio through Qt Multimedia.
         if [ $engine = "ffmpeg" ]; then
 
+            cp "$path/$QtX"Concurrent.dll $deploy
             cp "$path/$QtX"Multimedia.dll $deploy
         fi
 
@@ -346,6 +347,7 @@ elif [ $1 = "macOS" ]; then
 
         if [ $engine = "ffmpeg" ]; then
 
+            cp "$path"/QtConcurrent.dylib $deploy
             cp "$path"/QtMultimedia.dylib $deploy
         fi
 
@@ -443,6 +445,7 @@ elif [ $1 = "linux" ]; then
 
         if [ $engine = "ffmpeg" ]; then
 
+            cp "$path/lib$QtX"Concurrent.so.$qx $deploy
             cp "$path/lib$QtX"Multimedia.so.$qx $deploy
         fi
 
